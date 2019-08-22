@@ -1,0 +1,1 @@
+Para domar una mascota, primero tienen que tener un lazo, luego tienen que saber que mob quieren domar y tienen que hacerle un poco de daño, y pegarle con lazo, en caso de que lo hayan domado, les aparecerá un cartel avisandole. Se pueden domar TDOOS los mobs.
