@@ -1,2 +1,3 @@
 Reglas basicas:
-* No spam
+* No spam.
+* No ser ghl
