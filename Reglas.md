@@ -1,3 +1,2 @@
 Reglas basicas:
-No spam
-No flammear
+* No spam
