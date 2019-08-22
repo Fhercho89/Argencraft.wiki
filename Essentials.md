@@ -1,10 +1,10 @@
 Lista de comandos utiles:
-*/home para ir a tu home
-*/sethome para crear un home
-/warps para ver la lista de warps
-/warp nombre para ir a X warp
-/afk para mostrar que estas afk
-/back para volver a donde estuviste la ultima vez
+* /home para ir a tu home
+* /sethome para crear un home
+* /warps para ver la lista de warps
+* /warp nombre para ir a X warp
+* /afk para mostrar que estas afk
+* /back para volver a donde estuviste la ultima vez
 /balance para ver tu dinero
 /compass para ver tu direccion
 /delhome para borrar tu hogar
