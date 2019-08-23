@@ -1,3 +1,11 @@
-*  **[LISTA DE COMANDOS DE TRABAJOS](https://github.com/Fhercho89/Argencraft/wiki/Trabajos)**
+*  **[TRABAJOS](https://github.com/Fhercho89/Argencraft/wiki/Trabajos)**
 
-*  **[LISTA DE COMANDOS DE PROTECCION DE ZONA](https://github.com/Fhercho89/Argencraft/wiki/Proteccion-de-zona)**
+*  **[PROTECCION DE ZONA](https://github.com/Fhercho89/Argencraft/wiki/Proteccion-de-zona)**
+
+*  **[MASCOTAS](https://github.com/Fhercho89/Argencraft/wiki/MyPets-(mascotas))**
+
+*  **[FACTIONS](https://github.com/Fhercho89/Argencraft/wiki/Factions)**
+
+*  **[Essentials](https://github.com/Fhercho89/Argencraft/wiki/Essentials)**
+
+*  **[COSECHA](https://github.com/Fhercho89/Argencraft/wiki/Cosechar-con-click-derech)**
