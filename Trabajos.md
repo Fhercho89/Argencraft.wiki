@@ -1,5 +1,5 @@
 Para unirte a un trabajo, tenes que usar los siguientes comandos
-* /Jobs join y cualquiera de los siguientes nombres: POR EJEMPLO: /jobs join Minero.
+* /Jobs join y cualquiera de los siguientes nombres: POR EJEMPLO: **/jobs join Minero.**
 
 1. Leñador, Minero, Constructor, Excavador, Granjero, Cazador, Explorador, Artesano, Pescador, Herrero, Encantador, Alquimista
 
