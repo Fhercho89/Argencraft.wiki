@@ -1,1 +1,0 @@
-hay un plugin actualmente en el servidor el cual te permite cosechar todo con click derecho, elijes la planta, le haces click derecho y automáticamente va a cosechar y volver a plantarla automáticamente. **ATENCION: ¡NO DA DINERO EN CASO DE TENER EL TRABAJO DE GRANJERO!**
