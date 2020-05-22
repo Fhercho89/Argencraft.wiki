@@ -2,6 +2,8 @@ Para domar una mascota, primero tienen que tener un lazo, luego tienen que saber
 
 Las mascotas tienen diferentes habilidades especiales que distinguen del resto, brindan ventajas al jugador tanto como proteccion, buffs, extra inventario, capacidad de volar, etc!
 
+(En caso de recomendaciones, abrir hilo)
+
 * /petstore = Guarda la mascota activa
 * /petswitch = Abre menu para elegir cual mascota sacar
 * /petbehavior O /pet behaviour = Elegir el comportamiento de la mascota
