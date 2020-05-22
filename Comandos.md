@@ -7,5 +7,3 @@
 *  **[FACTIONS](https://github.com/Fhercho89/Argencraft/wiki/Factions)**
 
 *  **[Essentials](https://github.com/Fhercho89/Argencraft/wiki/Essentials)**
-
-*  **[COSECHA](https://github.com/Fhercho89/Argencraft/wiki/Cosechar-con-click-derech)**
